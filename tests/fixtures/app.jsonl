@@ -1,0 +1,8 @@
+{"timestamp": "2026-06-03T10:00:00Z", "level": "info", "message": "service started", "pid": 4123}
+{"timestamp": "2026-06-03T10:00:05Z", "level": "debug", "message": "loaded config from valioop.toml"}
+{"timestamp": "2026-06-03T10:01:00Z", "level": "warn", "message": "cache miss for key user:42"}
+{"timestamp": "2026-06-03T10:02:30Z", "level": "error", "message": "database TIMEOUT after 5000ms", "retry": 1}
+{"timestamp": "2026-06-03T10:02:31Z", "level": "error", "message": "request failed: upstream 503"}
+{"timestamp": "2026-06-03T10:05:00Z", "level": "info", "message": "health check ok"}
+{"timestamp": "2026-06-03T10:10:00Z", "level": "warn", "message": "slow query 1200ms on orders"}
+{"timestamp": "2026-06-03T10:15:00Z", "level": "error", "message": "connection TIMEOUT to redis"}

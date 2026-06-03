@@ -1,0 +1,9 @@
+2026-06-03 10:00:00 INFO service started pid=4123
+2026-06-03 10:00:05 DEBUG loaded config from valioop.toml
+2026-06-03 10:01:00 WARN cache miss for key user:42
+2026-06-03 10:02:30 ERROR database TIMEOUT after 5000ms retry=1
+2026-06-03 10:02:31 ERROR request failed: upstream 503
+2026-06-03 10:05:00 INFO health check ok
+2026-06-03 10:10:00 WARN slow query 1200ms on orders
+2026-06-03 10:15:00 ERROR connection TIMEOUT to redis
+plain line with no timestamp or level at all

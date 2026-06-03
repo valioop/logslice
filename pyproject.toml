@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "valioop-logslice"
+version = "1.0.0"
+description = "Filter and export structured (JSON Lines) or plain-text log files by level, time range, and regex."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+    "valioop-core>=1.0.0,<2.0.0",
+    "click>=8.1",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7.0"]
+
+[project.scripts]
+logslice = "valioop.logslice.cli:main"
+
+# Points at the get_adapter factory rather than the class directly, mirroring
+# the other ValiOOP tools: valioop-core's registry uses a runtime_checkable
+# Protocol whose isinstance() check passes for the *class object* (it has a
+# 'run' attribute), so a class entry point would be stored un-instantiated and
+# called as run(config) with the config bound to 'self'. A factory loads cleanly.
+[project.entry-points."valioop.tools"]
+logslice = "valioop.logslice.adapter:get_adapter"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/valioop"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
